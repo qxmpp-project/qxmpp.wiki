@@ -38,6 +38,7 @@ Complete:
 * XEP-0280: Message Carbons
 * XEP-0308: Last Message Correction
 * XEP-0313: Message Archive Management
+* XEP-0319: Last User Interaction in Presence ([#171](https://github.com/qxmpp-project/qxmpp/pull/171))
 * XEP-0352: Client State Indication
 
 Ongoing:
