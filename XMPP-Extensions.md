@@ -1,0 +1,1 @@
+This page has been moved to the documentation, see: https://github.com/qxmpp-project/qxmpp/blob/master/doc/xep.doc or http://doc.qxmpp.org (under related pages).
